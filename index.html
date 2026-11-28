@@ -3,21 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web & App Starter Kit</title>
-  <style>
-    body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem; background: #0f172a; color: #f8fafc; }
-    .container { max-width: 800px; margin: auto; }
-    .card { background: #1e293b; padding: 1.5rem; border-radius: 12px; margin-top: 1rem; }
-  </style>
+  <title>Web &amp; App Starter Kit</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>Web & App Starter Kit</h1>
+  <main class="container">
+    <h1>Web &amp; App Starter Kit</h1>
     <p>A lightweight, responsive starter template for modern web and application development.</p>
-    <div class="card">
+
+    <section class="card">
       <h2>Getting Started</h2>
-      <p>Customize this layout and connect your backend APIs to ship faster.</p>
-    </div>
-  </div>
+      <p>Customize this layout, connect your backend APIs, and build clean interfaces faster.</p>
+      <a href="#features" class="btn" id="cta-btn">Explore Structure</a>
+    </section>
+
+    <section class="card" id="features">
+      <h2>Project Structure</h2>
+      <p>Includes <code>index.html</code>, <code>style.css</code>, and <code>app.js</code> ready for rapid iteration.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
